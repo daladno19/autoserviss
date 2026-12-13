@@ -1,0 +1,9 @@
+[package]
+name = "autoserviss"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+eframe = "=0.31.1"
+rusqlite = { version = "=0.33.0", features = ["bundled"] }
+chrono = "0.4"
